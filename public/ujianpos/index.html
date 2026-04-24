@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ujian POS</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f6f5f3;
+            color: #1b1b18;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 12px 30px rgba(0,0,0,.12);
+            padding: 40px;
+            max-width: 520px;
+            width: 100%;
+            text-align: center;
+        }
+        .logo {
+            width: 120px;
+            margin: 0 auto 24px;
+        }
+        h1 {
+            margin: 0 0 12px;
+            font-size: 2rem;
+        }
+        p {
+            margin: 0 0 24px;
+            color: #595651;
+            line-height: 1.6;
+        }
+        .buttons {
+            display: grid;
+            gap: 16px;
+            margin-top: 16px;
+        }
+        .buttons a {
+            display: block;
+            padding: 14px 22px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+            transition: transform .2s ease, background .2s ease;
+        }
+        .buttons a:hover {
+            transform: translateY(-2px);
+        }
+        .btn-suppliers { background: #f53003; }
+        .btn-sales { background: #1b1b18; }
+        .footer {
+            margin-top: 32px;
+            font-size: .95rem;
+            color: #8a8780;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img class="logo" src="images/logo.svg" alt="Logo Ujian POS">
+        <h1>Ujian POS</h1>
+        <p>Menu utama untuk mengelola Suplier dan Penjualan. Pilih salah satu untuk masuk ke halaman data.</p>
+        <div class="buttons">
+            <a class="btn-suppliers" href="/suppliers">Data Suplier</a>
+            <a class="btn-sales" href="/sales">Data Penjualan</a>
+        </div>
+        <div class="footer">Gunakan halaman ini sebagai pintu masuk aplikasi POS Anda.</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use Illuminate\Database\Seeder;
+use App\Models\Supplier;
+use Faker\Factory as Faker;
+
+class SuppliersSeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        $faker = Faker::create('id_ID');
+        $warungs = [
+            'Warung Sari Makmur',
+            'Warung Bunda',
+            'Warung Maju Jaya',
+            'Warung Kurnia',
+            'Warung Lestari',
+            'Warung Sedap',
+            'Warung Cahaya',
+            'Warung Rindu',
+            'Warung Nusantara',
+            'Warung Siaga',
+            'Warung Berkah',
+            'Warung Sembako',
+            'Warung Serba Ada',
+            'Warung Suka Jaya',
+            'Warung Ayu',
+            'Warung Melati',
+            'Warung Prima',
+            'Warung Sehat',
+            'Warung Tani',
+            'Warung Sinar Baru',
+            'Warung Keluarga',
+            'Warung Rahayu',
+            'Warung Harapan',
+            'Warung Damai',
+            'Warung Kenangan',
+            'Warung Maju',
+            'Warung Manis',
+            'Warung Sejahtera',
+            'Warung Dewi',
+            'Warung Indah',
+            'Warung Rakyat',
+            'Warung Jaya Abadi',
+            'Warung Rasa',
+            'Warung Seruni',
+            'Warung Citra',
+            'Warung Sinergi',
+            'Warung Prima Jaya',
+            'Warung Mandiri',
+            'Warung Berkah Abadi',
+            'Warung Ratu',
+            'Warung Tirta',
+            'Warung Pertiwi',
+            'Warung Pelangi',
+            'Warung Padi',
+            'Warung Rindu Rasa',
+            'Warung Mantap',
+            'Warung Surya',
+            'Warung Sejuk',
+            'Warung Makmur Sentosa',
+            'Warung Langgeng',
+            'Warung Rajawali',
+            'Warung Berkah Jaya',
+            'Warung Puspa',
+            'Warung Suka Rasa',
+            'Warung Nusantara Jaya',
+            'Warung Hoki',
+            'Warung Bintang',
+            'Warung Pelita',
+            'Warung Rumah Kita',
+            'Warung Suka Makmur',
+            'Warung EKO',
+            'Warung Prima Sejati',
+            'Warung Seruni Lestari',
+            'Warung Harmoni',
+            'Warung Kecil',
+            'Warung Merdeka',
+            'Warung Bahagia',
+            'Warung Sejuta Rasa',
+            'Warung Setia',
+            'Warung Surya Indah',
+            'Warung Sido Makmur',
+            'Warung Jaya Sentosa',
+            'Warung Laris',
+            'Warung Megah',
+            'Warung Pagi Ceria',
+            'Warung Kedai Kita',
+            'Warung Sentosa',
+            'Warung Sejahtera Berseri',
+            'Warung Suka Sembako',
+            'Warung Mujur',
+            'Warung Cemerlang',
+            'Warung Pojok',
+            'Warung Cahaya Sejahtera',
+            'Warung Sedap Rasa',
+            'Warung Segar',
+            'Warung Pratama',
+            'Warung Sejuta Makmur',
+            'Warung Abadi',
+            'Warung Mawar',
+            'Warung Kencana',
+            'Warung Setiabudi',
+            'Warung Ceria',
+            'Warung Padi Makmur',
+            'Warung Adhika',
+            'Warung Surya Mandiri',
+            'Warung Rahayu Sejati',
+            'Warung Suka',
+            'Warung Santai',
+            'Warung Sawah',
+            'Warung Kebon',
+            'Warung Dua Saudara',
+            'Warung Rinjani',
+            'Warung Galuh',
+            'Warung Lestari Abadi',
+            'Warung Warna Warni',
+        ];
+
+        for ($i = 0; $i < 100; $i++) {
+            Supplier::create([
+                    'name' => $warungs[$i],
+                'address' => $faker->address,
+                'phone' => $faker->numerify('081460923429'),
+                'email' => $faker->safeEmail,
+            ]);
+        }
+    }
+}
